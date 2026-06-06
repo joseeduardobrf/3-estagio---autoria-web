@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+}
+
+header {
+    background-color: #1e293b;
+    padding: 20px;
+}
+
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    color: #ffffff;
+    font-size: 28px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 400px;
+    background: linear-gradient(rgba(30, 41, 59, 0.8), rgba(30, 41, 59, 0.8)),
+                url("https://images.unsplash.com/photo-1512820790803-83ca734da794");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-texto {
+    max-width: 800px;
+    padding: 30px;
+    color: white;
+}
+
+.hero-texto h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-texto p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #0ea5e9;
+    color: white;
+}
+
+.categorias {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.categorias h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.categoria-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.categoria {
+    background-color: #1e293b;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.categoria:hover {
+    background-color: #38bdf8;
+    color: #0f172a;
+    transform: scale(1.05);
+}
+
+.categoria.ativa {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+.livros {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.livros h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#contador-livros {
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.info-livro {
+    max-width: 850px;
+    margin: 0 auto 30px auto;
+    padding: 18px;
+    background-color: #ffffff;
+    border-left: 6px solid #38bdf8;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    font-weight: bold;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    padding: 25px;
+    border: 2px solid #e2e8f0;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.capa-livro {
+    width: 100%;
+    height: 150px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 2px;
+}
+
+.capa-html {
+    background: linear-gradient(135deg, #f97316, #7c2d12);
+}
+
+.capa-css {
+    background: linear-gradient(135deg, #38bdf8, #1e3a8a);
+}
+
+.capa-js {
+    background: linear-gradient(135deg, #facc15, #854d0e);
+    color: #1e293b;
+}
+
+.capa-design {
+    background: linear-gradient(135deg, #a855f7, #4c1d95);
+}
+
+.capa-logica {
+    background: linear-gradient(135deg, #22c55e, #14532d);
+}
+
+.capa-resp {
+    background: linear-gradient(135deg, #14b8a6, #134e4a);
+}
+
+.card h3 {
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.autor,
+.ano {
+    font-size: 14px;
+    color: #475569;
+    font-weight: bold;
+}
+
+.card button {
+    background-color: #1e293b;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 8px;
+}
+
+.card button:hover {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+.card.oculto {
+    display: none;
+}
+
+.beneficios {
+    padding: 50px 20px;
+    background-color: #e0f2fe;
+    text-align: center;
+}
+
+.beneficios h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.beneficios-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.beneficio {
+    background-color: white;
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #bae6fd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.beneficio:hover {
+    transform: translateY(-8px);
+}
+
+.beneficio h3 {
+    color: #1e293b;
+    margin-bottom: 15px;
+}
+
+.beneficio p {
+    line-height: 1.5;
+}
+
+.contato {
+    padding: 50px 20px;
+    background-color: #f4f6f8;
+    text-align: center;
+}
+
+.contato h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    padding: 14px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+form button {
+    background-color: #1e293b;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-texto h2 {
+        font-size: 30px;
+    }
+
+    .hero-texto p {
+        font-size: 16px;
+    }
+
+    .cards,
+    .categoria-container,
+    .beneficios-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card,
+    .beneficio {
+        width: 90%;
+    }
+}.capa-livro {
+    width: 100%;
+    height: 150px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 2px;
+}
+
+.capa-html {
+    background: linear-gradient(135deg, #f97316, #7c2d12);
+}
+
+.capa-css {
+    background: linear-gradient(135deg, #38bdf8, #1e3a8a);
+}
+
+.capa-js {
+    background: linear-gradient(135deg, #facc15, #854d0e);
+    color: #1e293b;
+}
+
+.capa-design {
+    background: linear-gradient(135deg, #a855f7, #4c1d95);
+}
+
+.capa-logica {
+    background: linear-gradient(135deg, #22c55e, #14532d);
+}
+
+.capa-resp {
+    background: linear-gradient(135deg, #14b8a6, #134e4a);
+}
